@@ -27,8 +27,8 @@ Android PebbleプラグインのBuildに必要なパッケージは以下の通�
 Quick Startの[Open an existing Android Studio project]を選択してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage01.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage01.png" border="0" width="364" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage01.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage01.png" border="0" width="364" alt="" />
     </a>
 </center>
 
@@ -46,8 +46,8 @@ dConnectDevicePebbleは<br>
 以下のボタンを押してください。Gradleビルドが始まります。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage02.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage02.png" border="0" width="66" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage02.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage02.png" border="0" width="66" alt="" />
     </a>
 </center>
 <br>
@@ -55,8 +55,8 @@ dConnectDevicePebbleは<br>
 次に、[Edit Configurations...]を押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage06.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage06.png" border="0" width="144" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage06.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage06.png" border="0" width="144" alt="" />
     </a>
 </center>
 
@@ -64,24 +64,24 @@ dConnectDevicePebbleは<br>
 そこで、[Do not launch Activity]を選択してOKを押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage07.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage07.png" border="0" width="364" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage07.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage07.png" border="0" width="364" alt="" />
     </a>
 </center>
 
 最後に、Runボタンを押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage03.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage03.png" border="0" width="50" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage03.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage03.png" border="0" width="50" alt="" />
     </a>
 </center>
 
 その後、このような画面が出てくるので、[Choose a running device]にチェックを入れて、インストールしたい端末を選んでOKをクリックしてください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage09.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage09.png" border="0" width="316" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage09.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage09.png" border="0" width="316" alt="" />
     </a>
 </center>
 
