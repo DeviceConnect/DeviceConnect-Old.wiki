@@ -34,7 +34,7 @@ Quick Startの[Open an existing Android Studio project]を選択してくださ�
 
 dConnectDevicePebbleを選択してください。<br>
 dConnectDevicePebbleは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDevicePebbleにあります。
+{レポジトリフォルダ}/Android/dConnectDevicePebbleにあります。
 
 <center>
 <a href="BuildManualFiles/PebbleAndroid/PebbleImage01.png" target="_blank">
@@ -86,4 +86,3 @@ dConnectDevicePebbleは<br>
 </center>
 
 **※注意：setting.gradleファイルはレポジトリ上の構成でビルドできるように設定されているため、ディレクトリ構造を変えてビルドするときはsetting.gradleファイルを適宜書き換えてください。**<br>
-

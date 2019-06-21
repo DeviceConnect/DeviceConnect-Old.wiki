@@ -1,5 +1,5 @@
 # はじめに
-DeviceConnect-Oldは、最新版のプラットフォームでは動作しなくなったDevice Connectシステムのプラグインやアプリのソースコード置き場になります。
+DeviceConnect-Oldは、最新版のプラットフォームではサポートできなくなったDevice Connectシステムのプラグインやアプリのソースコード置き場になります。
 
 ここでは、DeviceConnect-Oldにあるプロジェクトのビルド方法について説明します。
 

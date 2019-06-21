@@ -34,7 +34,7 @@ Quick Startの[Open an existing Android Studio project]を選択してくださ�
 
 dConnectDeviceSonySWを選択してください。
 dConnectDeviceSonySWは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceSonySWにあります。
+{レポジトリフォルダ}/Android/dConnectDeviceSonySWにあります。
 
 <center>
 <a href="BuildManualFiles/SonySWAndroid/SonySWImage01.png" target="_blank">
@@ -86,4 +86,3 @@ dConnectDeviceSonySWは<br>
 </center>
 
 **※注意：setting.gradleファイルはレポジトリ上の構成でビルドできるように設定されているため、ディレクトリ構造を変えてビルドするときはsetting.gradleファイルを適宜書き換えてください。**<br>
-

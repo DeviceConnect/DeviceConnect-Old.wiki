@@ -42,7 +42,7 @@ Quick Startの[Open an existing Android Studio project]を選択してくださ�
 
 dConnectDeviceAllJoynを選択してください。<br>
 dConnectDeviceAllJoynは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceAllJoynにあります。
+{レポジトリフォルダ}/Android/dConnectDeviceAllJoynにあります。
 
 <center>
 <a href="BuildManualFiles/AllJoynAndroid/AllJoynImage01.png" target="_blank">

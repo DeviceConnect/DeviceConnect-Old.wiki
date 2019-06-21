@@ -34,7 +34,7 @@ Quick Startの[Open an existing Android Studio project]を選択してくださ�
 
 dConnectDeviceFPLUGを選択してください。<br>
 dConnectDeviceFPLUGは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceFPLUGにあります。
+{レポジトリフォルダ}/Android/dConnectDeviceFPLUGにあります。
 
 <center>
 <a href="BuildManualFiles/FPLUGAndroid/FPLUGImage01.png" target="_blank">

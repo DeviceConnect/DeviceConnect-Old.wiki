@@ -38,7 +38,7 @@ Quick Startの[Open an existing Android Studio project]を選択してくださ�
 
 dConnectDeviceKadecotを選択してください。<br>
 dConnectDeviceKadecotは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceKadecotにあります。
+{レポジトリフォルダ}/Android/dConnectDeviceKadecotにあります。
 
 <center>
 <a href="BuildManualFiles/KadecotAndroid/KadecotImage01.png" target="_blank">
@@ -90,4 +90,3 @@ dConnectDeviceKadecotは<br>
 </center>
 
 **※注意：setting.gradleファイルはレポジトリ上の構成でビルドできるように設定されているため、ディレクトリ構造を変えてビルドするときはsetting.gradleファイルを適宜書き換えてください。**<br>
-

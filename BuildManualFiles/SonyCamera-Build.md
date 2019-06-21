@@ -29,7 +29,7 @@ Quick Startの[Open an existing Android Studio project]を選択してくださ�
 
 dConnectDevicePebbleを選択してください。<br>
 dConnectDeviceSonyCameraは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceSonyCameraにあります。
+{レポジトリフォルダ}/Android/dConnectDeviceSonyCameraにあります。
 
 <center>
 <a href="BuildManualFiles/SonyCameraAndroid/SonyCameraImage01.png" target="_blank">
@@ -81,4 +81,3 @@ dConnectDeviceSonyCameraは<br>
 </center>
 
 **※注意：setting.gradleファイルはレポジトリ上の構成でビルドできるように設定されているため、ディレクトリ構造を変えてビルドするときはsetting.gradleファイルを適宜書き換えてください。**<br>
-
