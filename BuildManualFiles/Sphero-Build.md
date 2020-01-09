@@ -47,7 +47,7 @@ Android SpheroプラグインのBuildに必要なパッケージは以下の通�
 下記のlibsフォルダを作成し、そこに上記のJARファイルをコピーしてください。
 
 ```
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceSphero/app/libs
+{レポジトリフォルダ}/Android/dConnectDeviceSphero/app/libs
 ```
 
 下記のフォルダにSDKのsoファイルが配置されています。
@@ -59,7 +59,7 @@ Android SpheroプラグインのBuildに必要なパッケージは以下の通�
 下記のlibsフォルダを作成し、そこに上記のSOファイルをフォルダごとコピーしてください。
 
 ```
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceSphero/app/src/main/jniLibs
+{レポジトリフォルダ}/Android/dConnectDeviceSphero/app/src/main/jniLibs
 ```
 
 以上により、外部SDKへの依存関係が解決されます。
@@ -71,14 +71,14 @@ Android SpheroプラグインのBuildに必要なパッケージは以下の通�
 Quick Startの[Open an existing Android Studio project]を選択してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage01.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage01.png" border="0" width="364" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage01.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage01.png" border="0" width="364" alt="" />
     </a>
 </center>
 
 dConnectDeviceSpheroを選択してください。<br>
 dConnectDeviceSpheroは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceSpheroにあります。
+{レポジトリフォルダ}/Android/dConnectDeviceSpheroにあります。
 
 <center>
 <a href="BuildManualFiles/SpheroAndroid/SpheroImage01.png" target="_blank">
@@ -90,8 +90,8 @@ dConnectDeviceSpheroは<br>
 以下のボタンを押してください。Gradleビルドが始まります。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage02.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage02.png" border="0" width="66" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage02.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage02.png" border="0" width="66" alt="" />
     </a>
 </center>
 <br>
@@ -99,8 +99,8 @@ dConnectDeviceSpheroは<br>
 次に、[Edit Configurations...]を押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage06.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage06.png" border="0" width="144" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage06.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage06.png" border="0" width="144" alt="" />
     </a>
 </center>
 
@@ -108,24 +108,24 @@ dConnectDeviceSpheroは<br>
 そこで、[Do not launch Activity]を選択してOKを押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage07.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage07.png" border="0" width="364" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage07.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage07.png" border="0" width="364" alt="" />
     </a>
 </center>
 
 最後に、Runボタンを押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage03.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage03.png" border="0" width="50" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage03.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage03.png" border="0" width="50" alt="" />
     </a>
 </center>
 
 その後、このような画面が出てくるので、[Choose a running device]にチェックを入れて、インストールしたい端末を選んでOKをクリックしてください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage09.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage09.png" border="0" width="316" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage09.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage09.png" border="0" width="316" alt="" />
     </a>
 </center>
 
