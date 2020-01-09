@@ -31,7 +31,7 @@ Quick Startの[Open an existing Android Studio project]を選択してくださ�
 
 dConnectDeviceHVCを選択してください。<br>
 dConnectDeviceHVCは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceHVCにあります。
+{レポジトリフォルダ}/Android/dConnectDeviceHVCにあります。
 
 <center>
 <a href="BuildManualFiles/HVCAndroid/HVCImage01.png" target="_blank">
