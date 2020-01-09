@@ -42,7 +42,7 @@ HVC-C2Wのサンプルアプリは、GitHubの以下のサイトで公開され�
 * HVCW.jar
 以下のディレクトリに配置してください。
 ```
-/DeviceConnect-Android/dConnectDevicePlugin/dConnectDeviceHVCC2W/app/libs
+/DeviceConnect-Old/Android/dConnectDeviceHVCC2W/app/libs
 ```
 
 * SOファイル
@@ -50,7 +50,7 @@ HVC-C2Wのサンプルアプリは、GitHubの以下のサイトで公開され�
 [HVC_C2W_SDK_Android/libs/](https://github.com/OmronSensingEggProject/HVC_C2W_SDK_Android/tree/master/libs)の/armeabi-v7aと/x86をディレクトリごと以下のディレクトリに配置してください。
 
 ```
-/DeviceConnect-Android/dConnectDevicePlugin/dConnectDeviceHVCC2W/app/src/main/jniLibs
+/DeviceConnect-Old/Android/dConnectDeviceHVCC2W/app/src/main/jniLibs
 ```
 
 **HVC_C2W_SDK_Android/libs/のlibHVCW.soにはjni部分が入っていないため、このままではデバイスプラグインインストール時にエラーが起きてしまいます。そのため、libHVCW.soのみは、[こちら](https://github.com/OmronSensingEggProject/HVC_C2W_SDK_Android/tree/master/sample/demo/hvc_c2w_sample/app/src/main/jniLibs)のディレクトリに配置されているものを使用してください。**
@@ -62,14 +62,14 @@ HVC-C2Wのサンプルアプリは、GitHubの以下のサイトで公開され�
 Quick Startの[Open an existing Android Studio project]を選択してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage01.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage01.png" border="0" width="364" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage01.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage01.png" border="0" width="364" alt="" />
     </a>
 </center>
 
 dConnectDeviceHVCC2Wを選択してください。<br>
 dConnectDeviceHVCC2Wは<br>
-{レポジトリフォルダ}/dConnectDevicePlugin/dConnectDeviceHVCC2Wにあります。
+{レポジトリフォルダ}/Android/dConnectDeviceHVCC2Wにあります。
 
 <center>
 <a href="BuildManualFiles/HVCC2WAndroid/HVCC2WImage01.png" target="_blank">
@@ -81,8 +81,8 @@ dConnectDeviceHVCC2Wは<br>
 以下のボタンを押してください。Gradleビルドが始まります。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage02.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage02.png" border="0" width="66" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage02.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage02.png" border="0" width="66" alt="" />
     </a>
 </center>
 <br>
@@ -90,8 +90,8 @@ dConnectDeviceHVCC2Wは<br>
 次に、[Edit Configurations...]を押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage06.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage06.png" border="0" width="144" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage06.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage06.png" border="0" width="144" alt="" />
     </a>
 </center>
 
@@ -99,24 +99,24 @@ dConnectDeviceHVCC2Wは<br>
 そこで、[Do not launch Activity]を選択してOKを押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage07.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage07.png" border="0" width="364" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage07.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage07.png" border="0" width="364" alt="" />
     </a>
 </center>
 
 最後に、Runボタンを押してください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage03.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage03.png" border="0" width="50" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage03.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage03.png" border="0" width="50" alt="" />
     </a>
 </center>
 
 その後、このような画面が出てくるので、[Choose a running device]にチェックを入れて、インストールしたい端末を選んでOKをクリックしてください。
 
 <center>
-    <a href="BuildManualFiles/Common/AndroidStudioImage09.png" target="_blank">
-        <img src="BuildManualFiles/Common/AndroidStudioImage09.png" border="0" width="316" alt="" />
+    <a href="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage09.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/wiki/TakayukiHoshi1984/DeviceConnect-Android/BuildManualFiles/Common/AndroidStudioImage09.png" border="0" width="316" alt="" />
     </a>
 </center>
 
